@@ -52,7 +52,7 @@ pip install pandas numpy matplotlib seaborn openpyxl
 1. Tải hoặc clone repo:
 
 ```bash
-git clone https://github.com/yourusername/sales-data-analysis.git
+git clone https://github.com/tda234574534243/phan-tich-du-lieu.git
 cd sales-data-analysis
 ```
 
@@ -89,7 +89,7 @@ python analysis.py
 - [x] Heatmap tương quan  
 - [ ] Báo cáo insight nâng cao  
 
-Xem [issues](https://github.com/yourusername/sales-data-analysis/issues) để theo dõi tiến độ và đề xuất tính năng.
+Xem [issues](https://github.com/tda234574534243/phan-tich-du-lieu/issues) để theo dõi tiến độ và đề xuất tính năng.
 
 ---
 
@@ -117,7 +117,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 Nhóm phát triển: yourname@example.com  
 
-Link project: [https://github.com/yourusername/sales-data-analysis](https://github.com/yourusername/sales-data-analysis)
+Link project: [https://github.com/tda234574534243/phan-tich-du-lieu](https://github.com/tda234574534243/phan-tich-du-lieu)
 
 ---
 
@@ -145,11 +145,11 @@ Link project: [https://github.com/yourusername/sales-data-analysis](https://gith
 [Seaborn]: https://img.shields.io/badge/Seaborn-77AC30?style=for-the-badge&logo=seaborn&logoColor=white
 [Seaborn-url]: https://seaborn.pydata.org/
 
-[contributors-shield]: https://img.shields.io/github/contributors/yourusername/sales-data-analysis.svg?style=for-the-badge
-[contributors-url]: https://github.com/yourusername/sales-data-analysis/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/yourusername/sales-data-analysis.svg?style=for-the-badge
-[forks-url]: https://github.com/yourusername/sales-data-analysis/network/members
-[stars-shield]: https://img.shields.io/github/stars/yourusername/sales-data-analysis.svg?style=for-the-badge
-[stars-url]: https://github.com/yourusername/sales-data-analysis/stargazers
-[issues-shield]: https://img.shields.io/github/issues/yourusername/sales-data-analysis.svg?style=for-the-badge
-[issues-url]: https://github.com/yourusername/sales-data-analysis/issues
+[contributors-shield]: https://img.shields.io/github/contributors/tda234574534243/phan-tich-du-lieu.svg?style=for-the-badge
+[contributors-url]: https://github.com/tda234574534243/phan-tich-du-lieu/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/tda234574534243/phan-tich-du-lieu.svg?style=for-the-badge
+[forks-url]: https://github.com/tda234574534243/phan-tich-du-lieu/network/members
+[stars-shield]: https://img.shields.io/github/stars/tda234574534243/phan-tich-du-lieu.svg?style=for-the-badge
+[stars-url]: https://github.com/tda234574534243/phan-tich-du-lieu/stargazers
+[issues-shield]: https://img.shields.io/github/issues/tda234574534243/phan-tich-du-lieu.svg?style=for-the-badge
+[issues-url]: https://github.com/tda234574534243/phan-tich-du-lieu/issues
