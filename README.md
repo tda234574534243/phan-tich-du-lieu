@@ -114,9 +114,6 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 ---
 
 ## 📧 Contact
-
-Nhóm phát triển: yourname@example.com  
-
 Link project: [https://github.com/tda234574534243/phan-tich-du-lieu](https://github.com/tda234574534243/phan-tich-du-lieu)
 
 ---
